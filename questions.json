@@ -1,0 +1,453 @@
+{
+  "heading": "THINIKING SKILL MOCK TEST 2",
+  "topics": [
+    {
+      "heading": "THINIKING SKILL MOCK TEST 2",
+      "questions": [
+        {
+          "questionNo": 1,
+          "question": "A report shows that students who volunteer in the community tend to perform better in school.<br><b>Aarav says:</b> “Volunteering must make students more responsible, which improves their academic results.”<br><b>Lina says:</b> “It might just be that high-achieving students are more likely to volunteer in the first place.”<br>Whose reasoning is stronger?",
+          "options": [
+            { "text": "Aarav only" },
+            { "text": "Lina only" },
+            { "text": "Both Aarav and Lina" },
+            { "text": "Neither Aarav nor Lina" }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 2,
+          "question": "A new city policy requires cyclists to wear helmets at all times.<br>Some cyclists argue that this policy discourages casual riders, which may reduce overall cycling in the city.<br>Which of the following, if true, most strengthens the cyclists’ argument?",
+          "options": [
+            { "text": "Most serious cycling injuries occur to riders who do not wear helmets." },
+            { "text": "Helmet laws in other cities led to a drop in the number of people cycling." },
+            { "text": "Cyclists can easily carry helmets when not riding." },
+            { "text": "People who cycle regularly already wear helmets." }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 3,
+          "question": "Statement: \"All employees who arrive late should be penalized. Punctuality is essential for success.\"<br>Which of the following is an assumption behind this statement?",
+          "options": [
+            { "text": "Success is impossible without punctuality." },
+            { "text": "Arriving late means someone is not dedicated to their work." },
+            { "text": "Penalizing lateness will make employees more punctual." },
+            { "text": "Employees who are late never succeed." }
+          ],
+          "answer": 2
+        },
+        {
+          "questionNo": 4,
+          "question": "Five participants competed in a puzzle challenge that involved five tricky tasks.<br>Nina solved more quickly than Priya but made two mistakes.<br>Leo got everything right but finished last.<br>Sam came in second and made one mistake.<br>Priya got more correct answers than Sam but took longer to finish.<br>Jade wasn't as quick as Sam, and Sam was slower than Nina.<br>Which of the following CANNOT be true?",
+          "options": [
+            { "text": "Nina didn’t come first." },
+            { "text": "Nina was faster than Jade." },
+            { "text": "Priya had fewer correct answers than Leo." },
+            { "text": "Nina had the lowest score overall." }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 5,
+          "question": "In Mr. Evans’ class, the student with the largest improvement in their score between any two consecutive weeks wins a prize.<br><img width='40%' src='./assests/images/1.png'><br>Who should win the prize?",
+          "options": [
+            { "text": "Laila" },
+            { "text": "Ron" },
+            { "text": "Mira" },
+            { "text": "Ben" }
+          ],
+          "answer": 2
+        },
+        {
+          "questionNo": 6,
+          "question": "A school finds that students who eat breakfast tend to get better grades.<br><b>Rohan:</b> “Eating breakfast improves academic performance.”<br><b>Sara:</b> “Maybe students who plan ahead to eat breakfast are also more organized in their studies.”<br>Whose reasoning is stronger?",
+          "options": [
+            { "text": "Rohan only" },
+            { "text": "Sara only" },
+            { "text": "Both Rohan and Sara" },
+            { "text": "Neither Rohan nor Sara" }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 7,
+          "question": "In a match of a new sport called Z-Ball, points can only be scored through Zaps and Zoops. In today's match, Avery’s team lost to Nia’s team by one Zoop. The final score was 36–34.<br>If only one Zoop was scored in total, which one of the following cannot be the Z-Ball scoring system?",
+          "options": [
+            { "text": "A Zoop scores 2 points, a Zap scores 1" },
+            { "text": "A Zoop scores 2 points, a Zap scores 2" },
+            { "text": "A Zoop scores 2 points, a Zap scores 3" },
+            { "text": "All of them" }
+          ],
+          "answer": 2
+        },
+        {
+          "questionNo": 8,
+          "question": "Kiran tells his friend Luca that the sum of the 3 digits of his house number is 18, and the digits increase from left to right.<br>Luca says that’s not enough to figure it out.<br>Which of the following clues by itself would best help Luca to deduce the number?",
+          "options": [
+            { "text": "Two digits are consecutive" },
+            { "text": "The number is even" },
+            { "text": "Two digits multiply to 27" },
+            { "text": "The digits are not all odd" }
+          ],
+          "answer": 2
+        },
+        {
+          "questionNo": 9,
+          "question": "Ms. Tran argues:<br>“Schools should include more practical subjects like Financial Planning and Coding, not just test-heavy ones like Chemistry and Literature. This gives students real-life skills they will use every day.”<br>Which of the following, if true, strengthens Ms. Tran’s argument?",
+          "options": [
+            { "text": "Real-world subjects help students prepare for adulthood more effectively" },
+            { "text": "Chemistry helps students understand scientific phenomena" },
+            { "text": "Not all students enjoy coding and budgeting" },
+            { "text": "Test-heavy subjects are essential for university admissions" }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 10,
+          "question": "Leila and Marcus are cousins. Their aunt promised to buy them both new tablets if they each scored above 85% in Science.<br>Leila got a tablet, but Marcus did not.<br><b>Amira:</b> “That means Marcus must have scored below 85%.”<br><b>Zane:</b> “That must mean Leila scored at least 85%.”<br>Who is correct?",
+          "options": [
+            { "text": "Amira only" },
+            { "text": "Zane only" },
+            { "text": "Both Amira and Zane" },
+            { "text": "Neither Amira nor Zane" }
+          ],
+          "answer": 1
+        },
+        {
+          
+    "questionNo": 11,
+    "question": "Voltatek Ltd. is installing high-speed fiber between two towns, Brookvale and Mapleford, which are 18 km apart. Two installation crews are working:<ul><li>Team X starts from Brookvale and lays 600 metres/day</li><li>Team Y starts from Mapleford and lays 300 metres/day</li></ul>If both start at the same time and work continuously, at what distance from Brookvale will they meet?",
+    "options": [
+      { "text": "13 km" },
+      { "text": "12 km" },
+      { "text": "10 km" },
+      { "text": "11 km" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": "People who own pets are reported to be happier than those who don’t.<br><b>Priya:</b> “Owning a pet increases happiness.”<br><b>Evan:</b> “Maybe happier people are just more likely to adopt pets.”<br>Whose reasoning is stronger?",
+    "options": [
+      { "text": "Priya only" },
+      { "text": "Evan only" },
+      { "text": "Both Priya and Evan" },
+      { "text": "Neither Priya nor Evan" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": "It is known that:<ul><li>Everyone who can design animations can also edit videos.</li><li>Everyone who can design animations can also draw concept art.</li><li>Not all who edit videos can design animations.</li><li>Everyone who can draw concept art can also design animations.</li></ul><b>Zoya says:</b> “Lena is great at concept art, so she can definitely edit videos.”<br><b>Dev says:</b> “Rafiq can’t design animations, so he won’t be able to edit videos.”<br>Whose reasoning is correct?",
+    "options": [
+      { "text": "Zoya only" },
+      { "text": "Dev only" },
+      { "text": "Both Zoya and Dev" },
+      { "text": "Neither" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": "Six children are standing in a circle on the grass, all facing toward the center.<br>Harvey is standing to the left of Talia and is directly across from Priya.<br>Noah is opposite Elsie and is standing beside Talia.<br>Mila stands between Priya and Elsie.<br>They are playing a ball-passing game that follows a set sequence:<br>First, a player throws the ball to the child standing directly opposite.<br>Then, that child passes the ball to the person on their left.<br>After three cycles of this pattern, Priya is holding the ball.<br>Who started with the ball?",
+    "options": [
+      { "text": "Harvey" },
+      { "text": "Mila" },
+      { "text": "Priya" },
+      { "text": "Talia" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 15,
+    "question": "An author released one novel each year from 2017 to 2021. The titles are:<br>Frost Veil, Echoes of Dawn, Velvet Code, Midnight Ember, Whispers Fade<br>Given:<ul><li>Frost Veil is not the first or last published.</li><li>Velvet Code was published after Midnight Ember.</li><li>Whispers Fade came after Frost Veil but before Velvet Code</li></ul>Which of the following cannot be true?",
+    "options": [
+      { "text": "Echoes of Dawn was published in 2017." },
+      { "text": "Midnight Ember was published in 2018." },
+      { "text": "Frost Veil was published in 2020." },
+      { "text": "Whispers Fade was published in 2019." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 16,
+    "question": "\"For a metro line to qualify as ultra-fast, it must carry at least 60,000 passengers daily and cover a distance of more than 450km from its first to last station.\"<br><b>Tariq:</b> My metro line can’t qualify as ultra-fast—it only carries 45,000 passengers a day.<br><b>Sana:</b> My metro line can’t qualify as ultra-fast as it carries 62,000 passengers and travels 470km, but that distance is from the third to the second-last station.<br>Who is correct?",
+    "options": [
+      { "text": "Tariq only" },
+      { "text": "Sana only" },
+      { "text": "Both Tariq and Sana" },
+      { "text": "Neither Tariq nor Sana" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 17,
+    "question": "The train from Cliffton to Northbay stops at four stations in between. Rina boarded at Cliffton and got off one stop before Northbay.<br>You’re told:<ul><li>Lakeside is after Meadowview but before Station Hill</li><li>Meadowview comes before Seaside</li><li>Seaside comes before Station Hill</li></ul>Which station did Rina get off at?",
+    "options": [
+      { "text": "Seaside" },
+      { "text": "Meadowview" },
+      { "text": "Lakeside" },
+      { "text": "Station Hill" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 18,
+    "question": "\"Employees are typically taken off the weekend shift if their customer satisfaction ratings drop. Occasionally, someone might also be removed for being late repeatedly.\"<br><b>Maya:</b> Manager is taking Raj off the weekend shift even though his customer reviews are great. I think it's because he's often late.<br><b>Leo:</b> If Raj was showing up on time and getting good reviews, there’s no way they’d remove him from the shift.<br>Who is correct?",
+    "options": [
+      { "text": "Maya only" },
+      { "text": "Leo only" },
+      { "text": "Both Maya and Leo" },
+      { "text": "Neither Maya nor Leo" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 19,
+    "question": "A family of 8 people including 4 kids dines at a café:<ul><li>5 meals at $12 each</li><li>2 meals at $13 each</li><li>1 meal at $14</li></ul>Two offers (only one can be used):<ul><li>Groups of 7+ get 1 cheapest meal free</li><li>Children receive a $4 discount each</li></ul>What is the lowest total bill using the better offer?",
+    "options": [
+      { "text": "$84" },
+      { "text": "$88" },
+      { "text": "$96" },
+      { "text": "$100" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 20,
+    "question": "\"Puppies tend to recognize their parents and form bonds starting from 8 weeks of age.<br> If adopted after that age without their parents, they may experience emotional distress.\"<br><b>Yasmin:</b> I adopted my puppy at 5 weeks, so it's not emotionally distressed.<br><b>Kiran:</b> I adopted the puppy after 8 weeks, but also adopted its parents, so it won’t be emotionally distressed.<br>Whose reasoning is correct?",
+    "options": [
+      { "text": "Yasmin only" },
+      { "text": "Kiran only" },
+      { "text": "Both Yasmin and Kiran" },
+      { "text": "Neither Yasmin nor Kiran" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 21,
+    "question": "In several wealthy nations, the birth rate has significantly declined over the past few decades. At the same time, citizens are enjoying longer lifespans. While this may sound like progress, it actually presents a future challenge: there will be a sharp increase in the number of elderly individuals needing assistance, and far fewer working-age adults to support them. If these trends continue, these societies may struggle to meet the care demands of their ageing populations.<br>Which of the following, if true, most strengthens the above argument?",
+    "options": [
+      { "text": "Many elderly individuals choose to live independently for as long as possible." },
+      { "text": "Life expectancy has increased more rapidly than the birth rate has fallen." },
+      { "text": "People over the age of 80 typically require significantly more healthcare than those under 65." },
+      { "text": "Countries with high birth rates often lack basic healthcare and infrastructure." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 22,
+    "question": "Some believe Kenya’s dominance in long-distance running comes from athletes being raised at high altitudes. But a stronger theory points to the cultural norm of children running long distances daily to school or for chores. This builds endurance and running technique early in life. As one Olympic medalist said, “We didn’t train formally—we just ran every day because that’s what life demanded.”<br>Which of the following, if true, most strengthens this argument?",
+    "options": [
+      { "text": "Many Kenyan athletes begin formal training only in their late teens." },
+      { "text": "Children in other mountainous countries don’t show the same athletic success." },
+      { "text": "Kenyan runners tend to retire from the sport later than athletes from other nations." },
+      { "text": "Running shoes and gear are often donated by international sponsors." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 23,
+    "question": "It’s popular to idolize successful entrepreneurs and public figures who claim to thrive on just 4 hours of sleep. However, research indicates that consistent sleep is key to maintaining mental sharpness and productivity. A team of German neuroscientists found that nearly all high-performing individuals reported sleeping 7–8 hours nightly, suggesting that good rest is essential for long-term success.<br>Which of the following, if true, most strengthens the above argument?",
+    "options": [
+      { "text": "Sleep deprivation can impair memory, judgment, and emotional stability." },
+      { "text": "Entrepreneurs tend to work more than 60 hours a week on average." },
+      { "text": "Media stories often exaggerate the routines of celebrities." },
+      { "text": "The effects of poor sleep can vary from person to person." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 24,
+    "question": "Jake warns his sister, Nora, “Be extra cautious when driving around 6 PM—that’s when the most road accidents happen. You’re more likely to get hurt then.”<br>Which of the following, if true, most weakens Jake’s argument?",
+    "options": [
+      { "text": "Far more vehicles are on the road around 6 PM compared to other times." },
+      { "text": "Nora has taken a defensive driving course." },
+      { "text": "Accidents can still happen even when you're driving very carefully." },
+      { "text": "Jake always avoids driving in the evenings himself." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 25,
+    "question": "Asha says violent video games are harmless because players know the difference between reality and fiction. Ravi disagrees: “Just like advertising can shape how we think, so can violent games. What we experience—even digitally—can influence how we behave offline.”<br>Which of the following, if true, most strengthens Ravi’s argument?",
+    "options": [
+      { "text": "Most violent games come with age ratings to restrict younger players." },
+      { "text": "Many players say they play games simply to unwind or relieve stress." },
+      { "text": "Some games include positive moral choices that players can make." },
+      { "text": "Studies show that repeated exposure to violence in media can reduce emotional sensitivity." }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 26,
+    "question": "A leading heritage conservationist argues: “While it’s important to generate public interest in history, allowing unrestricted access to ancient monuments is unsustainable. Too many visitors cause irreversible wear. We need to find alternative ways to share these sites without harming them.”<br>Which of the following, if true, most strengthens this argument?",
+    "options": [
+      { "text": "Detailed digital recreations of ancient sites can be made using modern technology." },
+      { "text": "Tourist interest in cultural heritage has significantly increased over the past decade." },
+      { "text": "Some visitors ignore preservation rules, even when clearly posted." },
+      { "text": "Many local communities depend on income from tourism to historic sites." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 27,
+    "question": "A study shows that people who drink more herbal tea tend to report feeling less anxious.<br><b>Marcus:</b> “Herbal tea must contain a chemical that cures anxiety.”<br><b>Priya:</b> “No, it proves that people who don’t drink herbal tea are just naturally more anxious.”<br>Who has made a valid argument?",
+    "options": [
+      { "text": "Marcus only" },
+      { "text": "Priya only" },
+      { "text": "Both Marcus and Priya" },
+      { "text": "Neither Marcus nor Priya" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 28,
+    "question": "Which letters are missing in this series?<br>ZY VU RQ ____ JI",
+    "options": [
+      { "text": "NM" },
+      { "text": "LK" },
+      { "text": "KJ" },
+      { "text": "IJ" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 29,
+    "question": "Olivia is taller than Maya, and Harper is shorter than Quinn.<br>If Olivia is shorter than Harper, who is shortest?",
+    "options": [
+      { "text": "Quinn" },
+      { "text": "Maya" },
+      { "text": "Olivia" },
+      { "text": "Harper" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 30,
+    "question": "Leo has $40. If Max spends $12, he will have half as much money as Leo.<br>How much does Max have?",
+    "options": [
+      { "text": "$20" },
+      { "text": "$26" },
+      { "text": "$32" },
+      { "text": "$44" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 31,
+    "question": "Four keys are placed on a glass table. The image below shows the view of the table from above.<br><img width='30%' src='./assests/images/3.png'><br>Which one of the following is a view from under the glass table?",
+    "options": [
+      { "image": "./assests/option/1.png" },
+      { "image": "./assests/option/2.png" },
+      { "image": "./assests/option/3.png" },
+      { "image": "./assests/option/4.png" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 32,
+    "question": "Liam, Noor, Jonah, and Priya all work at the same pizza shop. If they make more than 40 pizzas in a shift, they get a bonus.<br>Yesterday, Liam got a bonus, and Jonah made 45 pizzas.<br>If these statements are true, only ONE of the following must be true:",
+    "options": [
+      { "text": "Liam made 45 pizzas." },
+      { "text": "Noor did not get a bonus." },
+      { "text": "Jonah got a bonus." },
+      { "text": "Priya made fewer than 40 pizzas." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 33,
+    "question": "There are 28 students in Class 7A. Class 7B has 12 boys and 13 girls.<br>When the two classes combine, there are five more girls than boys.<br>How many girls are there in Class 7A?",
+    "options": [
+      { "text": "16" },
+      { "text": "15" },
+      { "text": "18" },
+      { "text": "19" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 34,
+    "question": "A street has a line of five houses next to each other on one side of the road.<br>The five houses all have front doors that are painted a different colour.<br>A student looks at the houses from the opposite side of the road. The student labels them according to the colour of the front door, and records which houses are to the left and which houses are to the right of each house.<br><img width='50%' src='./assests/images/2.png'><br>Which two houses are next to the yellow house?",
+    "options": [
+      { "text": "blue and pink" },
+      { "text": "blue and red" },
+      { "text": "green and pink" },
+      { "text": "green and red" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 35,
+    "question": "Ivy, Benji, Clara, Dean, Ella, and Frank sit at a round table. Clara sits opposite Ivy.<br> Frank is next to Benji. Ivy has Dean on her left and Benji on her right.<br>Who is on Clara’s left?",
+    "options": [
+      { "text": "Ivy" },
+      { "text": "Frank" },
+      { "text": "Ella" },
+      { "text": "Dean" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 36,
+    "question": "A survey shows that people who sleep less than six hours tend to drink more coffee during the day.<br><b>Omar:</b> “It’s more likely that people who sleep less need coffee to stay awake.”<br><b>Lena:</b> “Drinking coffee causes people to sleep less.”<br>Whose reasoning is stronger?",
+    "options": [
+      { "text": "Omar only" },
+      { "text": "Lena only" },
+      { "text": "Both Lena and Omar" },
+      { "text": "Neither Lena nor Omar" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 37,
+    "question": "Students who listen to classical music while studying tend to perform better on memory tests.<br><b>Jasmine:</b> \"Listening to classical music must improve memory.\"<br><b>Leo:</b> \"Maybe students who already have better memory prefer classical music.\"<br>Whose reasoning is stronger?",
+    "options": [
+      { "text": "Jasmine only" },
+      { "text": "Leo only" },
+      { "text": "Both Jasmine and Leo" },
+      { "text": "Neither Jasmine nor Leo" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 38,
+    "question": "Together, Maya, Noor, and Lila weigh 194 kg.<br>Maya weighs 9 kg more than Noor and 6 kg more than Lila.<br>How much does Maya weigh?",
+    "options": [
+      { "text": "52 kg" },
+      { "text": "56 kg" },
+      { "text": "61 kg" },
+      { "text": "70 kg" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 39,
+    "question": "Liam, Mia, Noah, Olivia, Paul, and Quinn sit at a round table.<br>Noah sits opposite Mia. Quinn is next to Olivia.<br> Mia has Liam on her left and Olivia on her right.<br>Who is on Noah’s left?",
+    "options": [
+      { "text": "Liam" },
+      { "text": "Olivia" },
+      { "text": "Paul" },
+      { "text": "Quinn" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 40,
+    "question": "After a school art competition, five students rank themselves from 1st to 5th, each favoring a different art form:<ul><li>Amira’s favorite is sculpting, and she ranked higher than Niko.</li><li>The 4th place student loves digital art.</li><li>Casey came 2nd, but didn’t beat Jules.</li><li>Ravi loves sketching.</li><li>The 1st place student’s favorite is painting.</li></ul>Who came 3rd?",
+    "options": [
+      { "text": "Amira" },
+      { "text": "Niko" },
+      { "text": "Jules" },
+      { "text": "Ravi" }
+    ],
+    "answer": 0
+  }
+      ]
+      
+      
+    }
+  ]
+}
